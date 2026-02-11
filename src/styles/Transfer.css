@@ -1,0 +1,44 @@
+/* Transfer Page Styles */
+
+.transfer-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.transfer-form {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.form-section h2 {
+  font-size: 1rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-section:last-of-type {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .transfer-page {
+    max-width: 100%;
+  }
+
+  .transfer-form {
+    padding: var(--spacing-md);
+  }
+
+  .form-section h2 {
+    font-size: 0.9rem;
+  }
+}

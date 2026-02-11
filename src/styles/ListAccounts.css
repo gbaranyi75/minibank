@@ -1,0 +1,42 @@
+/* List Accounts Page Styles */
+
+.list-accounts-page {
+  width: 100%;
+}
+
+.empty-state {
+  text-align: center;
+  padding: var(--spacing-xl);
+  background-color: var(--color-surface);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--border-radius-lg);
+  color: var(--color-text-light);
+}
+
+.empty-state p {
+  margin-bottom: 0;
+  font-size: 1.125rem;
+}
+
+.accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .accounts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .accounts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .empty-state {
+    padding: var(--spacing-lg);
+  }
+}

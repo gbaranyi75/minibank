@@ -1,0 +1,122 @@
+/* Account Card Styles */
+
+.account-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+}
+
+.account-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.account-header {
+  background-color: var(--color-background);
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.account-number {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.account-type {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.account-type.normal {
+  background-color: #dbeafe;
+  color: #0c2d48;
+}
+
+.account-type.savings {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.account-body {
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  flex: 1;
+}
+
+.account-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.account-label {
+  font-weight: 600;
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
+.account-value {
+  color: var(--color-text);
+  font-weight: 500;
+  text-align: right;
+  flex: 1;
+}
+
+.account-value.amount {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.account-value.amount.negative {
+  color: var(--color-error);
+}
+
+.account-created {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .account-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account-value {
+    text-align: left;
+    width: 100%;
+  }
+
+  .account-number {
+    font-size: 1rem;
+  }
+}
