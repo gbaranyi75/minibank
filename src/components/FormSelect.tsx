@@ -1,7 +1,3 @@
-/**
- * Form Select Component
- */
-
 import React from 'react';
 import '../styles/FormSelect.css';
 

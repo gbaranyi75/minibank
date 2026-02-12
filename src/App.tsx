@@ -11,8 +11,6 @@ import './App.css';
 function AppContent() {
   const [currentPage, setCurrentPage] = useState<string>('listAccounts');
 
-  console.log('AppContent rendered with page:', currentPage);
-
   const renderPage = () => {
     switch (currentPage) {
       case 'createAccount':

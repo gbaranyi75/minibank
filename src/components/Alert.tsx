@@ -1,7 +1,3 @@
-/**
- * Alert/Message Component
- */
-
 import React from 'react';
 import '../styles/Alert.css';
 

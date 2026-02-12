@@ -1,7 +1,3 @@
-/**
- * Bank Context for global state management
- */
-
 import { createContext, useReducer, type ReactNode } from 'react';
 import type { Account, BankState } from '../types/index';
 import {

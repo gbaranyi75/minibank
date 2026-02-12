@@ -1,7 +1,3 @@
-/**
- * Custom hook to use Bank Context
- */
-
 import { useContext } from 'react';
 import { BankContext } from '../context/BankContext';
 import type { BankContextType } from '../context/BankContext';

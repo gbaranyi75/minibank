@@ -1,7 +1,3 @@
-/**
- * Account Card Component
- */
-
 import React from 'react';
 import type { Account } from '../types/index';
 import { AccountType } from '../types/index';

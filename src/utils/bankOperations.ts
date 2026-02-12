@@ -20,7 +20,7 @@ export function createNormalAccount(
   return {
     accountNumber,
     userName,
-    amount: VALIDATION.WELCOME_BONUS, // 10 EUR welcome bonus
+    amount: VALIDATION.WELCOME_BONUS,
     type: AccountType.NORMAL,
     createdAt: new Date(),
   };
@@ -65,12 +65,10 @@ export function canWithdraw(
   }
 
   if (account.type === AccountType.SAVINGS) {
-    // Savings account cannot go negative
     if (account.amount - amount < 0) {
       return { allowed: false, reason: 'Savings account cannot have negative balance' };
     }
   } else if (account.type === AccountType.NORMAL) {
-    // Normal account has overdraft limit
     if (account.amount - amount < VALIDATION.NORMAL_ACCOUNT_OVERDRAFT_LIMIT) {
       return {
         allowed: false,

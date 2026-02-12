@@ -1,7 +1,3 @@
-/**
- * List Accounts Page
- */
-
 import React from 'react';
 import { useBank } from '../hooks/useBank';
 import { AccountCard } from '../components/AccountCard';

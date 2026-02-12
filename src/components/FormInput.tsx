@@ -1,7 +1,3 @@
-/**
- * Form Input Component
- */
-
 import React from 'react';
 import '../styles/FormInput.css';
 

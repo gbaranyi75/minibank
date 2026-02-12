@@ -1,7 +1,3 @@
-/**
- * Deposit Page
- */
-
 import React, { useState } from 'react';
 import { useBank } from '../hooks/useBank';
 import { FormInput } from '../components/FormInput';
